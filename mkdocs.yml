@@ -1,0 +1,75 @@
+site_name: conicfolio
+site_url: https://docs.conicfolio.com
+site_description: Official developer documentation for conicfolio — mathematical optimization APIs built for scale across 18 production industries.
+repo_url: https://github.com/conicfolio/conicfolio-python
+repo_name: conicfolio/conicfolio-python
+copyright: "&copy; 2026 conicfolio &middot; Anagatam Technologies Private Limited"
+
+theme:
+  name: material
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: pink
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: pink
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Overview: index.md
+  - Quickstart: quickstart.md
+  - SDKs & Drop-Ins:
+      - Python SDK & CLI: sdk/python.md
+      - 1-Line CVXPY & PuLP Drop-In: sdk/cvxpy-pulp.md
+  - Core Guarantees:
+      - Certify-KKT Proofs: concepts/certify-kkt.md
+      - Heal-IIS Auto-Repair: concepts/heal-iis.md
+  - API Reference:
+      - Raw Math & Binary CSC: api/raw-math.md
+      - 18 Industry Verticals: api/verticals.md
+      - DecisionOps & Webhooks: api/decisionops.md
+  - AI Agents:
+      - Model Context Protocol (/mcp): ai/mcp.md
+  - Benchmarks: benchmarks.md
+  - Pricing: pricing.md
